@@ -10,22 +10,22 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: 📥 Checkout Repo
+      - name: 📥 Repo'yu Klonla
         uses: actions/checkout@v3
 
-      - name: 📦 Install Dependencies
+      - name: 📦 Bağımlılıkları Yükle
         run: npm install
 
-      - name: 🏗️ Build React App
+      - name: 🏗️ React Uygulamasını Derle
         run: npm run build
 
-      - name: 🚚 FTP Deploy to Hostinger
+      - name: 🚚 Hostinger'a Yükle
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftp
-          port: ${{ secrets.FTP_PORT }}
-          local-dir: ./build/
-          server-dir: /public_html/
+          server: ${{ secrets.FTP_SERVER }} # ftp.dilarayilmazui.com
+          username: ${{ secrets.FTP_USERNAME }} # FTP kullanıcı adınız
+          password: ${{ secrets.FTP_PASSWORD }} # FTP şifreniz
+          protocol: ftp # Hostinger FTP ise ftp, SFTP ise sftp yazın
+          port: ${{ secrets.FTP_PORT }} # 21 (FTP) veya 65002 (SFTP)
+          local-dir: ./build/ # React projesinin build klasörü
+          server-dir: /public_html/ # Sunucudaki dizin

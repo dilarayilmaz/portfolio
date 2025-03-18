@@ -27,5 +27,5 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }} # FTP şifreniz
           protocol: ftp # Hostinger FTP ise ftp, SFTP ise sftp yazın
           port: ${{ secrets.FTP_PORT }} # 21 (FTP) veya 65002 (SFTP)
-          local-dir: ./build/ # React projesinin build klasörü
-          server-dir: /public_html/ # Sunucudaki dizin
+          local-dir: build/ # React projesinin build klasörü
+          server-dir: public_html/ # Sunucudaki dizin

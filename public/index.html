@@ -1,46 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
 
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="theme-color" content="#B2F142" />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+  <!-- Primary Meta Tags -->
+  <title>Dilara Yılmaz - UI/UX Designer & Web Developer Portfolio</title>
+  <meta name="title" content="Dilara Yılmaz - UI/UX Designer & Web Developer Portfolio" />
+  <meta name="description"
+    content="Professional UI/UX Designer and Web Developer creating user-centered digital experiences. Specializing in Figma, React, and modern web technologies. View my portfolio of mobile apps, web applications, and design projects." />
+  <meta name="keywords"
+    content="UI/UX Designer, Web Developer, Portfolio, Figma, React, Adobe XD, Web Design, Mobile App Design, User Experience, User Interface, Frontend Developer, Creative Designer, Istanbul, Turkey" />
+  <meta name="author" content="Dilara Yılmaz" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="English" />
+  <meta name="revisit-after" content="7 days" />
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://dilarayilmaz.com" />
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+  <!-- Favicon and Icons -->
+  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/avatar.png" />
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+  <!-- Preload Critical Resources -->
+  <link rel="preload" href="%PUBLIC_URL%/avatar.png" as="image" />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" as="style"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" />
+  </noscript>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dilarayilmaz.com" />
+  <meta property="og:title" content="Dilara Yılmaz - UI/UX Designer & Web Developer Portfolio" />
+  <meta property="og:description"
+    content="Professional UI/UX Designer and Web Developer creating user-centered digital experiences. Specializing in Figma, React, and modern web technologies." />
+  <meta property="og:image" content="%PUBLIC_URL%/social-preview.png" />
+  <meta property="og:site_name" content="Dilara Yılmaz Portfolio" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://dilarayilmaz.com" />
+  <meta property="twitter:title" content="Dilara Yılmaz - UI/UX Designer & Web Developer Portfolio" />
+  <meta property="twitter:description"
+    content="Professional UI/UX Designer and Web Developer creating user-centered digital experiences. Specializing in Figma, React, and modern web technologies." />
+  <meta property="twitter:image" content="%PUBLIC_URL%/social-preview.png" />
+
+  <!-- Additional SEO Meta Tags -->
+  <meta name="geo.region" content="TR" />
+  <meta name="geo.placename" content="Istanbul" />
+  <meta name="geo.position" content="41.0082;28.9784" />
+  <meta name="ICBM" content="41.0082, 28.9784" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dilara Yılmaz",
+    "jobTitle": "UI/UX Designer & Web Developer",
+    "description": "Professional UI/UX Designer and Web Developer creating user-centered digital experiences",
+    "url": "https://dilarayilmaz.com",
+    "image": "%PUBLIC_URL%/avatar.png",
+    "sameAs": [
+      "https://linkedin.com/in/dilarayilmaz",
+      "https://github.com/dilarayilmaz"
+    ],
+    "knowsAbout": [
+      "UI/UX Design",
+      "Web Development",
+      "Figma",
+      "React",
+      "Adobe XD",
+      "Mobile App Design",
+      "User Experience",
+      "User Interface Design"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Istanbul",
+      "addressCountry": "TR"
+    }
+  }
+  </script>
+
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
 </html>
